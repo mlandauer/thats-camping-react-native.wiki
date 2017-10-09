@@ -1,6 +1,11 @@
+## Providing feedback to That's Camping
+
 There are two different ways you can provide feedback for That's Camping.
 
-The best way is to create an issue directly on the system we use for tracking features and bugs. This does, however, require you to create a Github account if you don't already have one.
+The easiest way is to send me an email at mlandauer@gmail.com. I'll do my best to get back to you as soon as possible.
 
-If you don't know what any of that means, that's totally fine - that means that you should email me your suggestions at mlandauer@gmail.com.
+If you're able to go the extra mile, instead please [create an issue directly on the system (Github) we use for tracking features and bugs](https://github.com/mlandauer/thats-camping-react-native/issues/new). This makes seeing the progress on things super easy and transparent. It does, however, require you to create a Github account if you don't already have one.
+
+
+
 
